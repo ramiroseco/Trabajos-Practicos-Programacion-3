@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Deportes Unca - Inscripción</title>
+</head>
+<body>
+    <header>
+        <h1>Deportes Unca</h1>
+        <nav>
+            <ul>
+                <li><a href="pagina1.html">Inicio</a></li>
+                <li><a href="pagina1.html">Actividades deportivas</a></li>
+                <li><a href="inscripciones.html">Mis inscripciones</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Inscripción a Actividad Deportiva</h2>
+            
+            <form action="inscripciones.html" method="post">
+                <fieldset>
+                    <legend>1. Información de la actividad</legend>
+                    
+                    <p>
+                        <label for="actividad">Actividad:</label>
+                        <input type="text" id="actividad" name="actividad" value="Fútbol" disabled>
+                    </p>
+                    <p>
+                        <label for="lugar">Lugar:</label>
+                        <input type="text" id="lugar" name="lugar" value="Cancha techada" disabled>
+                    </p>
+                    <p>
+                        <label for="dia">Día:</label>
+                        <input type="text" id="dia" name="dia" value="Martes y jueves" disabled>
+                    </p>
+                    <p>
+                        <label for="horario">Horario:</label>
+                        <input type="text" id="horario" name="horario" value="18:00-19:30" disabled>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Datos del participante</legend>
+                    
+                    <p>
+                        <label for="nombre">Apellido y nombre:</label>
+                        <input type="text" id="nombre" name="nombre" maxlength="100" required>
+                    </p>
+                    <p>
+                        <label for="dni">DNI:</label>
+                        <input type="text" id="dni" name="dni" maxlength="8" pattern="[0-9]*" inputmode="numeric" placeholder="Ej:30123123" required>
+                    </p>
+                    <p>
+                        <label for="fnac">Fecha de nacimiento:</label>
+                        <input type="date" id="fnac" name="fnac">
+                    </p>
+                    <p>
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email">
+                    </p>
+                    <p>
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 3834123456" maxlength="10">
+                    </p>
+                    <p>
+                        Sexo:
+                        <input type="radio" id="sexo_f" name="sexo" value="Femenino">
+                        <label for="sexo_f">Femenino</label>
+                        
+                        <input type="radio" id="sexo_m" name="sexo" value="Masculino">
+                        <label for="sexo_m">Masculino</label>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Información deportiva</legend>
+                    
+                    <p>
+                        <label for="nivel">Nivel:</label>
+                        <select id="nivel" name="nivel">
+                            <option value="inicial">Inicial</option>
+                            <option value="intermedio">Intermedio</option>
+                            <option value="avanzado">Avanzado</option>
+                        </select>
+                    </p>
+                    
+                    <p>
+                        ¿Posee experiencia previa?:
+                        <input type="radio" id="exp_si" name="experiencia" value="Si">
+                        <label for="exp_si">Sí</label>
+                        
+                        <input type="radio" id="exp_no" name="experiencia" value="No">
+                        <label for="exp_no">No</label>
+                    </p>
+                    
+                    <p>
+                        <label for="observaciones">Observaciones:</label><br>
+                        <textarea id="observaciones" name="observaciones" rows="4" cols="40"></textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Aceptación de condiciones</legend>
+                    <p>
+                        <input type="checkbox" id="condiciones" name="condiciones" required>
+                        <label for="condiciones">Acepto las condiciones de inscripción.</label>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Aceptar</button>
+                    <button type="reset">Cancelar</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Deportes Unca - 2026</p>
+    </footer>
+</body>
+</html>
