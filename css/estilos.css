@@ -1,5 +1,6 @@
 h1{
     color: #044D83;
+
 }
 h2{
     color: #044D83;
@@ -13,6 +14,25 @@ body{
     background-color:#6EC6E8;
 }
 
-.navbar-brand img{
-    background-color:#FFFFFF;
+article{
+   background-color: white;
+}
+
+footer{
+    background-color: #005A9C;
+}
+
+header {
+    background-color: #005A9C;
+}
+header p{
+    color: white;
+}
+header h1{
+    color: white;
+}
+section h2{
+    display: inline;
+    background-color: #005A9C;
+
 }
